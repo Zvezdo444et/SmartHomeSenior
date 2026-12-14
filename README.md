@@ -48,13 +48,9 @@ Open each `.ino` in Arduino IDE, select the matching board and port, and upload.
 - [Adafruit GFX](https://github.com/adafruit/Adafruit-GFX-Library)
 - [MCUFRIEND_kbv](https://github.com/prenticedavid/MCUFRIEND_kbv)
 
-If UNO cannot be flashed over USB, [docs/uno-via-nano-isp.md](docs/uno-via-nano-isp.md) explains how to use the Nano as an ISP programmer.
-
 ## Documentation
 
-- [docs/explanatory-note.md](docs/explanatory-note.md) — full Russian explanatory note (analysis, requirements, design and testing)
 - [docs/wiring-schematic.jpg](docs/wiring-schematic.jpg) — structural wiring diagram
-- [docs/uno-via-nano-isp.md](docs/uno-via-nano-isp.md) — flashing UNO through Nano
 
 ## License
 

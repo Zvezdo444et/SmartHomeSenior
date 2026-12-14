@@ -48,13 +48,9 @@
 - [Adafruit GFX](https://github.com/adafruit/Adafruit-GFX-Library)
 - [MCUFRIEND_kbv](https://github.com/prenticedavid/MCUFRIEND_kbv)
 
-Если UNO не прошивается через USB, в [docs/uno-via-nano-isp.md](docs/uno-via-nano-isp.md) описана прошивка через Nano в режиме ISP.
-
 ## Документация
 
-- [docs/explanatory-note.md](docs/explanatory-note.md) — полная пояснительная записка (анализ, требования, проектирование и тестирование)
 - [docs/wiring-schematic.jpg](docs/wiring-schematic.jpg) — структурная электрическая схема
-- [docs/uno-via-nano-isp.md](docs/uno-via-nano-isp.md) — прошивка UNO через Nano
 
 ## Лицензия
 
